@@ -81,6 +81,7 @@
 [data-theme="dark"] .bg-mustard,
 [data-theme="dark"] .bg-terracotta,
 [data-theme="dark"] section[style*="background-color: var(--color-warm-cream)"],
+[data-theme="dark"] div[style*="background-color: var(--color-warm-cream)"],
 [data-theme="dark"] section[style*="background-color: var(--color-sage)"] {
     background-color: var(--primary-bg) !important;
 }
